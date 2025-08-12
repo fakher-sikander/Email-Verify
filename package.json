@@ -1,5 +1,4 @@
 {
-  "type": "module",
   "name": "emailverify",
   "version": "1.0.0",
   "main": "index.js",
@@ -8,9 +7,17 @@
     "watch": "postcss style.css -o dist/style.css --watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fakher-Sikander-clustox/Email-Verify.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Fakher-Sikander-clustox/Email-Verify/issues"
+  },
+  "homepage": "https://github.com/Fakher-Sikander-clustox/Email-Verify#readme",
   "description": "",
   "devDependencies": {
     "autoprefixer": "^10.4.21",
